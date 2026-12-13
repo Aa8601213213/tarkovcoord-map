@@ -1,19 +1,23 @@
 # TarkovCoord Map V2.0 — Escape from Tarkov Companion Utility
 
+[![Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/tarkovcoord-map)
+
+> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/tarkovcoord-map](https://yjynkiaw.itch.io/tarkovcoord-map)  
+> Portable Windows build is hosted exclusively on **itch.io** ($0 or optional donation to support development). No GitHub binary attachments.
+
 ![TarkovCoord Map Banner](./banner.png)
 
 > **V2.0 BattlEye-safe Tarkov HUD: 4K click-through mini-radar, 5-point trail, extract compass, Keep-Quest vs Flea-Net vs Trader decision tree & 8-caliber armor pen chart.**
 
-[![Get V2.0 on itch.io](https://img.shields.io/badge/Get%20V2.0%20on%20itch.io-%241.99%20Launch%20Price-fa5c5c?style=for-the-badge&logo=itch.io&logoColor=white)](https://yjynkiaw.itch.io/tarkovcoord-map)
 ![Version 2.0](https://img.shields.io/badge/Release-V2.0%20Hardcore-7c3aed?style=for-the-badge)
 ![Windows 10/11](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078d4?style=for-the-badge)
 ![Zero Memory Read](https://img.shields.io/badge/Architecture-Zero%20Memory%20%7C%20Zero%20Hooks-2ea44f?style=for-the-badge)
 
 ---
 
-## Official V2.0 Download — $1.99 Launch Special (One-Time License)
+## Official V2.0 Download — Free / Name Your Own Price on itch.io)
 
-Get the standalone portable Windows `.exe` (9.04 MB, no installer, no subscription, no Overwolf) directly from the official itch.io store page at the **$1.99 launch price**:
+Get the standalone portable Windows `.exe` (9.04 MB, no installer, no subscription, no Overwolf) directly from the official itch.io store page at the **Free / Name Your Own Price on itch.io
 
 **👉 [https://yjynkiaw.itch.io/tarkovcoord-map](https://yjynkiaw.itch.io/tarkovcoord-map)**
 
@@ -69,5 +73,5 @@ Get the standalone portable Windows `.exe` (9.04 MB, no installer, no subscripti
 
 All official V2.0 releases, changelogs, and devlogs are published exclusively on itch.io:
 
-- **Store Page & V2.0 Download ($1.99)**: [https://yjynkiaw.itch.io/tarkovcoord-map](https://yjynkiaw.itch.io/tarkovcoord-map)
+- **Store Page & V2.0 Download (Free / Name Your Own Price on itch.io)**: [https://yjynkiaw.itch.io/tarkovcoord-map](https://yjynkiaw.itch.io/tarkovcoord-map)
 - **Bug Reports / Feature Requests**: Open an issue in this repository.
